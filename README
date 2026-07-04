@@ -1,0 +1,29 @@
+MOLS_test.cpp - testing grounds for making latin squares and the like algorithmically
+
+Functions:
+-vector<int> getSquareA(int row, int col, int n) 
+    -make orignal latin square, doesn't work for 2 or 6
+-vector<int> getSquareB(int row, int col, int n) 
+    -make A's orthognal pair also doesn't work for 2 or 6
+-vector<pair<int, int>> checkMOLS(vector<int> squareA, vector<int> squareB, int n) 
+    -makes a visual matrix of ordered pairs from A&B
+-bool isMOLS(vector<int> squareA, vector<int> squareB, int n) 
+    -double checks that all pairs are unique
+
+-vector<int> partialSquareN() & partialSquareM
+    -hopefully will make partial squares 
+
+To do:
+-Get partial Squares working (going to work this out on paper first)
+-make sure they are not critical but they are orthognally critical
+
+-ideas for implemtations
+    -to start remove pieces from an already vaild MOLS 
+    -after every removal check the criticalality of the square
+    -and see how many ways in can be solved
+    -could be fun to run in parallel
+
+Complile- g++ -std=c++23 MOLS_test.cpp -o MOLS 
+run-  ./MOLS
+
+
